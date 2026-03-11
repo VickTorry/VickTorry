@@ -13,4 +13,4 @@ My background is ops-heavy: I've designed workflows, integrated APIs, and shippe
 
 **Looking for:** Product Engineer / Solutions Engineer / Full-stack / Technical PM roles — remote, open to US & EU companies.
 
-📫 victoriadudnyk@gmail.com · [LinkedIn](https://www.linkedin.com/in/victoria-dudnyk) · [Portfolio coming soon]
+📫 victoriadudnyk@gmail.com · [LinkedIn](https://www.linkedin.com/in/victoria-dudnyk) · 🌐 [pixelfreight.com](https://www.pixelfreight.com) — freight consulting & software studio I founded
